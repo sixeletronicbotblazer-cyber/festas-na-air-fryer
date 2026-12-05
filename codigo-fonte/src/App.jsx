@@ -7,6 +7,7 @@ import { content } from './content.js';
 import { comercial } from './comercial.js';
 import { getHolidayTiming } from './calendar.js';
 import ScrollRail from './ScrollRail.jsx';
+import PurchaseToasts from './PurchaseToasts.jsx';
 
 function CTA({ href = '#oferta', children = 'Quero minha edição especial', light = false }) {
   return <a className={`btn${light ? ' btn--light' : ''}`} href={href}>{children}</a>;
@@ -369,6 +370,7 @@ export default function App() {
       </main>
       <footer><div className="container footer-inner"><Brand /><p>Festas na Air Fryer. Material digital para uso pessoal.</p><p>Fotos ilustrativas. Consulte as orientações do fabricante do seu aparelho.</p></div></footer>
       <Modal modal={modal} onClose={closeModal} />
+      <PurchaseToasts />
     </>
   );
 }
