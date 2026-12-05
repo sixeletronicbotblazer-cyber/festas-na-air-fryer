@@ -3,7 +3,7 @@ export const comercial = {
   price: 'R$ 19,90',
   priceValue: 19.90,
   seasonYear: 2026,
-  checkoutUrl: '',
+  checkoutUrl: 'https://pay.cakto.com.br/nned6ar_1416182',
   edition: 'Edição Especial de Natal e Ano Novo',
   recipeCount: 150,
   bonusCount: 4,
