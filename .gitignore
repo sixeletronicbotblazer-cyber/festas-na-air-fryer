@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+
+# Builds gerados
+codigo-fonte/dist/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.vscode/
+.idea/

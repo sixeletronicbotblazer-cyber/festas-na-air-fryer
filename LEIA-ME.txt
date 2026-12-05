@@ -1,0 +1,25 @@
+FESTAS NA AIR FRYER — MESA DE CASA
+Exportação da última versão aprovada (05/12/2026).
+
+CONTEÚDO
+1. site-pronto/: página compilada, com CSS, JavaScript, imagens, fontes e PDF da amostra. Envie TODO o conteúdo dessa pasta à raiz da hospedagem. Use um servidor HTTP/HTTPS; abrir index.html por duplo clique não é a forma de execução indicada.
+2. codigo-fonte/: projeto React + Vite editável. Inclui src/, public/, dependências declaradas e lockfile. Imagens originais em public/assets/originais/.
+3. documentacao/: copy e diretrizes do projeto.
+
+PARA O SEU CONSTRUTOR / AGENTE
+Use codigo-fonte/ para editar ou adaptar a página. Preserve a identidade Mesa de Casa, a paleta verde/creme/vermelho natalino e o layout mobile-first. Mantenha o carrossel contínuo e as animações com suporte à preferência de reduzir movimento. O pacote não é um template nativo de Elementor ou outro editor específico; a importação depende dos recursos do construtor.
+
+LINK DE PAGAMENTO
+No arquivo codigo-fonte/src/comercial.js, preencha checkoutUrl com o seu link. Depois gere uma nova build para ativar a compra. Enquanto estiver vazio, o botão mostra a mensagem de checkout em preparação.
+
+COMO EDITAR E GERAR A PÁGINA
+Use Node.js 22.12 ou superior e pnpm compatível com o lockfile.
+Dentro de codigo-fonte/:
+  pnpm install --frozen-lockfile
+  pnpm run dev
+Para publicar alterações:
+  pnpm run build
+Publique o conteúdo da pasta dist/ gerada, na raiz do domínio.
+
+OBSERVAÇÕES
+A contagem sazonal usa o calendário de São Paulo e o ano de 2026, definido em src/comercial.js. A amostra grátis está em public/downloads/rabanada-amostra.pdf. Este ZIP contém a página e seus assets; não contém os PDFs completos das 150 receitas e dos quatro bônus. Esses entregáveis precisam ser finalizados e configurados na plataforma de entrega.
